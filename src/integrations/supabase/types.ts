@@ -202,6 +202,115 @@ export type Database = {
         }
         Relationships: []
       }
+      watch_alerts: {
+        Row: {
+          created_at: string
+          delivery_note: string | null
+          id: string
+          push_sent_at: string | null
+          sources: NonNullable<Json>
+          summary: string
+          title: string
+          user_id: string
+          watch_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          delivery_note?: string | null
+          id?: string
+          push_sent_at?: string | null
+          sources?: NonNullable<Json>
+          summary: string
+          title: string
+          user_id: string
+          watch_id: string
+        }
+        Update: {
+          created_at?: string
+          delivery_note?: string | null
+          id?: string
+          push_sent_at?: string | null
+          sources?: NonNullable<Json>
+          summary?: string
+          title?: string
+          user_id?: string
+          watch_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "watch_alerts_watch_id_fkey"
+            columns: ["watch_id"]
+            isOneToOne: false
+            referencedRelation: "watches"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      watches: {
+        Row: {
+          active: boolean
+          created_at: string
+          currency: string
+          id: string
+          kind: string
+          last_checked_at: string | null
+          last_error: string | null
+          last_fingerprint: string | null
+          last_sources: NonNullable<Json>
+          last_summary: string | null
+          lease_until: string | null
+          next_check_at: string
+          notify_push: boolean
+          query: string
+          target_price: number | null
+          title: string
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          active?: boolean
+          created_at?: string
+          currency?: string
+          id?: string
+          kind: string
+          last_checked_at?: string | null
+          last_error?: string | null
+          last_fingerprint?: string | null
+          last_sources?: NonNullable<Json>
+          last_summary?: string | null
+          lease_until?: string | null
+          next_check_at?: string
+          notify_push?: boolean
+          query: string
+          target_price?: number | null
+          title: string
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          active?: boolean
+          created_at?: string
+          currency?: string
+          id?: string
+          kind?: string
+          last_checked_at?: string | null
+          last_error?: string | null
+          last_fingerprint?: string | null
+          last_sources?: NonNullable<Json>
+          last_summary?: string | null
+          lease_until?: string | null
+          next_check_at?: string
+          notify_push?: boolean
+          query?: string
+          target_price?: number | null
+          title?: string
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

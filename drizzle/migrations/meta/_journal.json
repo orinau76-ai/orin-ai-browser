@@ -15,6 +15,13 @@
       "when": 1788492744110,
       "tag": "0001_create_push_tokens",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797140170934,
+      "tag": "0002_create_background_watches",
+      "breakpoints": true
     }
   ]
 }
